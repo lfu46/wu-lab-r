@@ -12,7 +12,8 @@ another instance.
 ## Use
 
 ```r
-source("/Users/longpingfu/Downloads/wu-lab-r/wulab.R")
+# once:  git clone https://github.com/lfu46/wu-lab-r.git
+source("path/to/wu-lab-r/wulab.R")   # wulab.R sources everything under R/ relative to itself
 
 intensity_cols <- c("Intensity.Tuni_1", "Intensity.Tuni_2", "Intensity.Tuni_3",
                     "Intensity.Ctrl_4", "Intensity.Ctrl_5", "Intensity.Ctrl_6")
